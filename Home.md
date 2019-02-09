@@ -5,7 +5,7 @@ There's not really that much to tell, but you can find information on how to set
 
 ---
 
-###Looking for downloads?
+### Looking for downloads?
 * [GitHub](https://github.com/KennyTV/Maintenance/releases)
 * [Spigot forums](https://www.spigotmc.org/resources/maintenance.40699/)
 * [Sponge forums]()
