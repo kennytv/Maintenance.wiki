@@ -6,13 +6,11 @@ There's not really that much to tell, but you can find information on how to set
 ---
 
 ### Looking for downloads?
-* [GitHub](https://github.com/KennyTV/Maintenance/releases)
+* [GitHub](https://github.com/KennyTV/Maintenance/releases) (recommended)
 * [Spigot forums](https://www.spigotmc.org/resources/maintenance.40699/)
-* [Sponge forums]()
-* [Velocity forums]()
+* [Sponge forums]() (possibly outdated)
+* [Velocity forums]() (possibly outdated)
 * [Changelogs](https://github.com/KennyTV/Maintenance/blob/master/.github/CHANGELOG.md)
-
----
 
 ## Support
 ### Bug reports
@@ -23,7 +21,6 @@ If you simply want to chat or want to ask some other questions, you can join my 
 
 [![Discord server](https://i.imgur.com/3OFMqkl.png)](https://discord.gg/vGCUzHq)
 
----
 
 ## Wiki
 Now feel free to read some of the articles on this wiki, that you can find by coordinating with the sidebar on the right!

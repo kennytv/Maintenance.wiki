@@ -1,0 +1,11 @@
+## Overarching admin permission
+If a player has the `maintenance.admin` permission, they will have access to all Maintenance related commands and actions, so you won't have to distribute each permission individually.
+
+## Command permissions
+The `maintenance.command` permission is required to use the `/maintenance` command in general.
+
+To get a full list of command permission, see [**here**](https://github.com/KennyTV/Maintenance/wiki/Commands).
+
+## Other permissions
+* `maintenance.bypass` to be able to join the server during maintenance
+* `maintenance.joinnotification` to receive a notification when someone tries to join the server during maintenance
