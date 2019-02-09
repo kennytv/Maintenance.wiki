@@ -1,14 +1,19 @@
 # Maintenance wiki
+
 Welcome to the Maintenance wiki!
 There's not really that much to tell, but you can find information on how to set up this plugin, how to use its developer API and a list of commands and permissions.
+
 ---
-Looking for downloads?
+
+###Looking for downloads?
 * [GitHub](https://github.com/KennyTV/Maintenance/releases)
 * [Spigot forums](https://www.spigotmc.org/resources/maintenance.40699/)
 * [Sponge forums]()
 * [Velocity forums]()
 * [Changelogs](https://github.com/KennyTV/Maintenance/blob/master/.github/CHANGELOG.md)
+
 ---
+
 ## Support
 ### Bug reports
 You can report bugs on the [issue tracker](https://github.com/KennyTV/Maintenance/issues) here on GitHub.
@@ -19,5 +24,6 @@ If you simply want to chat or want to ask some other questions, you can join my 
 [![Discord server](https://i.imgur.com/3OFMqkl.png)](https://discord.gg/vGCUzHq)
 
 ---
+
 ## Wiki
 Now feel free to read some of the articles on this wiki, that you can find by coordinating with the sidebar on the right!

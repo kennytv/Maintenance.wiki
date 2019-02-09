@@ -1,7 +1,7 @@
 ## Contents
 
-* [**Home**](Home.md)
-* [**Plugin updates**](Setup.md#Updates)
+* [**Home**](https://github.com/KennyTV/Maintenance/wiki)
+* [**Plugin updates**](https://github.com/KennyTV/Maintenance/wiki/API#Updates)
 
 ### Setup (and features)
 * [**Configuration**](Setup.md#Configuration)
@@ -9,6 +9,6 @@
 * [**Permissions**](Setup.md#Permissions)
 
 ### API
-* [**Maintenance as a dependency**](API.md#using-maintenance-as-a-dependency)
-* [**Getting an API instance**](API.md#getting-an-api-instance)
-* [**API Usage**](API.md#api-usage)
+* [**Maintenance as a dependency**](https://github.com/KennyTV/Maintenance/wiki/API#using-maintenance-as-a-dependency)
+* [**Getting an API instance**](https://github.com/KennyTV/Maintenance/wiki/API#getting-an-api-instance)
+* [**API Usage**](https://github.com/KennyTV/Maintenance/wiki/API#api-usage)
