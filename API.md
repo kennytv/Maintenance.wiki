@@ -5,7 +5,7 @@ Nonetheless, you can hook into the plugin and use its given api methods, if you 
 ## Using Maintenance as a dependency
 You more or less have to possibilities hooking into Maintenance.
 
-### Adding it to the project's libraroes
+### Adding it to the project's libraries
 You can simply [download the API jar file](https://github.com/KennyTV/Maintenance/raw/master/MaintenanceAPI.jar) and add it to your project's library (this works slightly differently for different IDE, but a quick google search should reveal that).
 
 ### Installing it with a shell to maven
