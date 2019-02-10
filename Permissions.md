@@ -1,6 +1,8 @@
 ## Overarching admin permission
 If a player has the `maintenance.admin` permission, they will have access to all Maintenance related commands and actions, so you won't have to distribute each permission individually.
 
+This permission is also required to receive update notifications.
+
 ## Command permissions
 The `maintenance.command` permission is required to use the `/maintenance` command in general.
 

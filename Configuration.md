@@ -1,0 +1,121 @@
+## General
+You can find the config file with all its fields and comments [**here**](https://gist.github.com/KennyTV/a73f2aed1e278d4c927f9f6a3ef9fde2).
+It will be created when you start your server with this plugin on it for the first time. Next to the config, a `language-en.yml` and a `WhitelistedPlayers.yml` file will be created as well.
+
+## Configuration file
+Here's a list of configuration fields and a short explanation for each one.
+
+---
+##### `maintenance-enabled`
+Default: `false`\
+Enables maintenance on your server. Also changeable using the `/maintenance <on/off>` command.
+
+If running on Bungee/Velocity and using MySQL, this value is ignored.
+
+---
+##### `pingmessages`
+Default:\
+`  - "&cMaintenance mode!%NEWLINE%&6We will be back soon!"`\
+The message shown in the multiplayer server list motd when maintenance is enabled.
+
+If you put in multiple entries, one of them will be chosen randomly on every ping.
+
+If running an endtimer, the time left can be displayed by including `%TIMER%` in a pingmessage (also works in playercount(-hover) message).
+
+---
+##### `enable-playercountmessage` 
+Default: `true`\
+Enables the playercountmessage (see a field below). If disables, the normal playercount will be shown during maintenance.
+
+---
+##### `playercountmessage`
+Default: `&4Maintenance`\
+Shown at the top right corner of the server in the serverlist, where the playercount would normally be displayed.
+
+If you still want to include the playercount (but in a custom message), `%ONLINE%` and `%MAX%` can do just that (e.g. `"&cMaintenance &7%ONLINE%&8/&7%MAX%"`).
+
+---
+##### `playercounthovermessage`
+Default: `"&cCurrently under%NEWLINE%&cmaintenance"`\
+Is shown when you move your mouse above the text at the top right corner of the server in the serverlist, where the playercount would normally be displayed.
+
+---
+##### `custom-maintenance-icon`
+Default: `false`\
+If set to true, the server icon will be changed to the `maintenance-icon.png` file in the plugin's folder during maintenance.
+
+---
+##### `send-join-notification`
+Default: `false`\
+If maintenance is enabled and a player without bypass permissions tries to join the server, a message will be sent to all online players on that server with the `maintenance.joinnotification` permission.
+
+---
+##### `language`
+Default: `en`\
+See [**here**](https://github.com/KennyTV/Maintenance/wiki/Configuration#language-file) for more information.
+
+---
+##### `timer-broadcast-for-seconds`
+Default: `[1200, 900, 600, 300, 120, 60, 30, 20, 10, 5, 4, 3, 2, 1]`\
+When running a start-/endtimer, a broadcast will be sent x seconds before the timer ends.
+
+---
+##### `update-checks`
+Default: `true`\
+If enabled, the plugin will check for updates once on startup and on the first join per startup for players with the `maintenance.admin` permission.
+
+It really is not recommended to disable this, as every update includes some fixes and internal improvements, so not updating usually means less stability and no guarantee for any support regarding that old version.
+
+---
+### Additional fields for the Bungee/Velocity version:
+##### `proxied-maintenance-servers`
+Enables maintenance the listed proxied servers. Also changeable using the `/maintenance <on/off> <server>` command.
+
+---
+##### `fallback`
+Default: `lobby`\
+If maintenance is enabled on a proxied server, the players on that server will obviously have to be sent somewhere else. The set fallback server is exactly that.
+
+If there is no fallback server set or it it is for some reason  not reachable, players will instead be kicked off the entire network.
+
+---
+#### MySQL section
+Used to connect multiple proxy instances to a database, so that you won't have to enable/disable maintenance on each proxy by hand.
+This means, that if you change the maintenance status of the proxy/a proxied server on one proxy, your other proxies will see a change in the database, change their mode as well (and kick online players if necessary).
+
+---
+##### `use-mysql`
+Default: `false`\
+Enables the MySQL connection.
+
+---
+##### `host`, `port`, `database`, `username`, `password`
+Information required to connect to your database.
+
+---
+##### `update-interval`
+Default: `15`\
+Requests to the database will only be made at least x seconds after the last request, so there won't be a request on every single ping and join on a server with many players.
+
+Set this to 0 to make a database request on (almost) every single ping (0 is not recommended if having more than a hundred concurrent players, then I'd recommend keeping it from 10-60).
+
+---
+## Language file
+Determines which file most messages will be taken from, the default is `en` (English).
+Other available default languages are `de` (German), `fr` (French) and `pt` (Portuguese).
+
+Other that that, you can simply edit the messages present in the file to your hearts content.
+
+## WhitelistedPlayers file
+Players listed in this file can join the server regardless of whether maintenance is enabled or not.
+You can either add and remove players to/from the maintenance whitelist with the [`/maintenance <add/remove> <name/uuid>`](https://github.com/KennyTV/Maintenance/wiki/Commands#maintenance-add-nameuuid) command, or do the same by hand in the file itself.
+To do this, simply put their uuid and name into the file in this format: `<uuid>: <name>`.
+
+An example could be:
+```yaml
+# You can add and remove players with the '/maintenance <add/remove> <name/uuid>' command.
+# Alternatively, you can just add their uuid and name here by hand in the following format:
+
+a8179ff3-c201-4a75-bdaa-9d14aca6f83f: KennyTV
+069a79f4-44e9-4726-a5be-fca90e38aaf5: Notch
+```
