@@ -118,7 +118,7 @@ Starts a timer after which maintenance will be disabled on a proxied server.
 
 ---
 ##### `/maintenance status`
-Permission: `maintenance.status`\
+Permission: `maintenance.singleserver.status`\
 Lists all proxied servers that are currently under maintenance.
 
 ---
