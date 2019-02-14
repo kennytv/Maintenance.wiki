@@ -17,8 +17,6 @@ Both minor and major updates however should **always** be greatly considered to 
 If there is an update, you can choose to download the latest version from either one of these websites:
 * [GitHub](https://github.com/KennyTV/Maintenance/releases) (recommended)
 * [Spigot forums](https://www.spigotmc.org/resources/maintenance.40699/)
-* [Sponge forums]() (might be out of date)
-* [Velocity forums]() (might be out of date)
 
 The other option is to use the `/maintenance update` (and subsequently `/maintenance forceupdate`) command ingame, to have the latest version automatically installed. This means however, that you have to restart your server more or less directly after updating, as it might throw up some issues (due to the plugin jar being replaced). If you restart the server afterwards, the newest version will be installed and you will be perfectly fine.
 
