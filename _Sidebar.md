@@ -12,3 +12,6 @@
 * [**Maintenance as a dependency**](https://github.com/KennyTV/Maintenance/wiki/API#using-maintenance-as-a-dependency)
 * [**Getting an API instance**](https://github.com/KennyTV/Maintenance/wiki/API#getting-an-api-instance)
 * [**API Usage**](https://github.com/KennyTV/Maintenance/wiki/API#api-usage)
+
+### Addon
+* [**Using PAPI placeholders**](https://github.com/KennyTV/Maintenance/wiki/MaintenanceAddon)
