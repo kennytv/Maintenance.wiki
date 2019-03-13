@@ -12,8 +12,9 @@ There's not really that much to tell, but you can find information on how to set
 * [Changelogs](https://github.com/KennyTV/Maintenance/blob/master/.github/CHANGELOG.md)
 
 ### Other forum threads
-* [Sponge forums](https://forums.spongepowered.org/t/maintenance/27421) (possibly outdated)
-* [Velocity forums](https://forums.velocitypowered.com/t/maintenance/129) (possibly outdated)
+* [Velocity forums](https://forums.velocitypowered.com/t/maintenance/129)
+* [Ore forums](https://ore.spongepowered.org/KennyTV/Maintenance)
+* [Sponge forums](https://forums.spongepowered.org/t/maintenance/27421) (replaced by the Ore page)
 
 ## Support
 ### Bug reports
