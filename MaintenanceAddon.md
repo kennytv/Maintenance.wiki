@@ -16,7 +16,7 @@ Currently available are:
 * `%maintenance_server_<server>%` to display the maintenance status of a specific proxied server, where `<server>` should be replaced with the name of the server to check
 
 ## Download and updates
-To download the latest version of the addon, click **[here](https://kennytv.eu/maintenance/addon/)**.
+To download the latest version of the addon, click **[here](https://github.com/KennyTV/MaintenanceAddon/releases/)**.
 The addon does not have an autoupdater, which means you will only be notified in the following ways:
 * Announcements on the [Discord server](https://discord.gg/vGCUzHq)
 * Notes in updates of the actual Maintenance plugin
