@@ -11,7 +11,7 @@ You can simply [download the API jar file](https://github.com/KennyTV/Maintenanc
 ### Installing it with a shell to maven
 Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](http://kennytv.eu/maintenance/api-installer).
 
-After saving and closing it, the api will automatically be installed to your local maven repository when executing the shell.
+After saving and executing it (e.g. with Git Bash), the api will automatically be installed to your local maven repository when executing the shell.
 
 Now you can add it to your maven project by including this in your pom:
 ```xml
