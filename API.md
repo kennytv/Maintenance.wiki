@@ -17,9 +17,9 @@ Now you can add it to your maven project by including this in your pom:
 ```xml
 <dependencies>
     <dependency>
-        <groupId>eu.kennytv</groupId>
+        <groupId>eu.kennytv.maintenance</groupId>
         <artifactId>maintenance-api</artifactId>
-        <version>3.0</version>
+        <version>3.0.1</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
