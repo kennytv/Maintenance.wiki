@@ -20,4 +20,4 @@ To download the latest version of the addon, click **[here](https://github.com/K
 The addon does not have an autoupdater, which means you will only be notified in the following ways:
 * Announcements on the [Discord server](https://discord.gg/vGCUzHq)
 * Notes in updates of the actual Maintenance plugin
-* Checking the version number on this wiki page - which currently is **1.0**
+* Checking for newer commits and releases or watching the project [**on GitHub**](https://github.com/KennyTV/MaintenanceAddon/)
