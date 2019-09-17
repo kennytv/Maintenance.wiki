@@ -11,3 +11,6 @@ To get a full list of command permission, see [**here**](https://github.com/Kenn
 ## Other permissions
 * `maintenance.bypass` to be able to join the server during maintenance
 * `maintenance.joinnotification` to receive a notification when someone tries to join the server during maintenance
+
+On Bungee/Velocity:
+* `maintenance.singleserver.bypass.<server>` to be able to join the proxied server during maintenance (whereas `<server>` is the target server name in lowercase letters)
