@@ -9,7 +9,7 @@ You more or less have to possibilities hooking into Maintenance.
 You can simply [download the API jar file](https://github.com/KennyTV/Maintenance/raw/master/MaintenanceAPI.jar) and add it to your project's library (this works slightly differently for different IDE, but a quick google search should reveal that).
 
 ### Installing it with a shell to maven
-Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](http://kennytv.eu/maintenance/api-installer).
+Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](https://gist.github.com/KennyTV/9edff4b306164ab5c1956b8b2f216d6a).
 
 After saving and executing it (e.g. with Git Bash), the api will automatically be installed to your local maven repository when executing the shell.
 
