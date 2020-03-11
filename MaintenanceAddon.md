@@ -6,7 +6,7 @@ The addon sends all necessary information from the Bungee to the Spigot servers,
 After that, the addon creates the placeholders on those Spigot servers and they can be used.
 
 ## Installation
-You have to put the addon jar both on your Bungee's plugins folder, as well as every Spigot server's plugin folder, for which you want to have the placeholders on.
+You have to put the **addon jar** (not the main one! see download section below) both on your Bungee's plugins folder, as well as every Spigot server's plugin folder, for which you want to have the placeholders on.
 After the first start with the addon on the Bungee, an `addon.yml` file will be created in the MaintenanceBungee directory.
 In there, you can change the messages the placeholders should display.
 
