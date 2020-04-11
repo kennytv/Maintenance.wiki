@@ -79,6 +79,12 @@ If maintenance is enabled on a proxied server, the players on that server will o
 If there is no fallback server set or it it is for some reason  not reachable, players will instead be kicked off the entire network.
 
 ---
+### `waiting-server`
+Default: ``\
+If maintenance is enabled globally, you can define a "waiting" lobby for players to be sent to instead of being kicked. New players will also be connected to this waiting server.
+Leave this empty to disable the feature.
+
+---
 #### MySQL section
 Used to connect multiple proxy instances to a database, so that you won't have to enable/disable maintenance on each proxy by hand.
 This means, that if you change the maintenance status of the proxy/a proxied server on one proxy, your other proxies will see a change in the database, change their mode as well (and kick online players if necessary).
