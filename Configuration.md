@@ -139,7 +139,7 @@ If you for some reason are not able to establish SSL connections to your databas
 ---
 ## Language file
 Determines which file most messages will be taken from, the default is `en` (English).
-Other available default languages are `de` (German), `fr` (French) and `pt` (Portuguese).
+Other available default languages are `de` (German), `fr` (French), `pt` (Portuguese), `es` (Spanish), `ru` (Russian), and `it` (Italian).
 
 Other that that, you can simply edit the messages present in the file to your hearts content.
 
