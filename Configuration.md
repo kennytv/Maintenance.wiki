@@ -23,6 +23,19 @@ If you put in multiple entries, one of them will be chosen randomly on every pin
 If running an endtimer, the time left can be displayed by including `%TIMER%` in a pingmessage (also works in playercount(-hover) message).
 
 ---
+#### `enable-timerspecific-messages`
+Default: `false`\
+Enables specific pingmessages to be shown during endtimers. See below for more info.
+
+---
+#### `timerspecific-messages`
+Default:\
+`  - "&cMaintenance mode!%NEWLINE%&6We will be back in %TIMER%!"`\
+Similar to the `pingmessages` setting, these messages will be shown for the motd when an endtimer is running, so you can have different messages for when an endtimer is running/not running.
+
+The `%TIMER%` variable shows the time left. Its format can be edited in the language file.
+
+---
 ##### `enable-playercountmessage` 
 Default: `true`\
 Enables the playercountmessage (see a field below). If disables, the normal playercount will be shown during maintenance.
@@ -50,9 +63,22 @@ Default: `false`\
 If maintenance is enabled and a player without bypass permissions tries to join the server, a message will be sent to all online players on that server with the `maintenance.joinnotification` permission.
 
 ---
+##### `kick-online-players`
+Default: `true`\
+Set this to false if you do not want the already online players to be kicked when you enable maintenance (new connections will still be blocked).
+
+---
 ##### `language`
 Default: `en`\
 See [**here**](https://github.com/KennyTV/Maintenance/wiki/Configuration#language-file) for more information.
+
+---
+##### `continue-endtimers-after-restart`
+Default: `enabled: false`, `end: 0`\
+If enabled and the server is restarted while running an endtimer, the timer will be continued after the restart.
+If the timer ends while the server is offline, maintenance will be disabled as soon as the server starts again.
+
+The `end` value is for internal saving, so you should not change that at any time.
 
 ---
 ##### `timer-broadcast-for-seconds`
@@ -79,7 +105,7 @@ If maintenance is enabled on a proxied server, the players on that server will o
 If there is no fallback server set or it it is for some reason  not reachable, players will instead be kicked off the entire network.
 
 ---
-### `waiting-server`
+#### `waiting-server`
 Default: ``\
 If maintenance is enabled globally, you can define a "waiting" lobby for players to be sent to instead of being kicked. New players will also be connected to this waiting server.
 Leave this empty to disable the feature.
@@ -104,6 +130,11 @@ Default: `15`\
 Requests to the database will only be made at least x seconds after the last request, so there won't be a request on every single ping and join on a server with many players.
 
 Set this to 0 to make a database request on (almost) every single ping (0 is not recommended if having more than a hundred concurrent players, then I'd recommend keeping it from 10-60).
+
+---
+##### `use-ssl`
+Default: `true`\
+If you for some reason are not able to establish SSL connections to your database, you may disable it here.
 
 ---
 ## Language file
