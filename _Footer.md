@@ -1,0 +1,1 @@
+You can also always get support on my Discord server: https://discord.gg/vGCUzHq
