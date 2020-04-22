@@ -1,6 +1,6 @@
 ## General info
 As I don't think it is really necessary, I currently don't have an actual maven repo set up.
-Nonetheless, you can hook into the plugin and use its given api methods, if you really need to.
+Nonetheless, you can hook into the plugin and use its given API methods, if you really need to.
 
 ## Using Maintenance as a dependency
 You more or less have to possibilities hooking into Maintenance.
@@ -11,7 +11,7 @@ You can simply [download the API jar file](https://github.com/KennyTV/Maintenanc
 ### Installing it with a shell to maven
 Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](https://gist.github.com/KennyTV/9edff4b306164ab5c1956b8b2f216d6a).
 
-After saving and executing it (e.g. with Git Bash), the api will automatically be installed to your local maven repository when executing the shell.
+After saving and executing it (e.g. with Git Bash), the API will automatically be installed to your local maven repository when executing the shell.
 
 Now you can add it to your maven project by including this in your pom:
 ```xml
@@ -45,7 +45,7 @@ IMaintenanceProxy api =  (IMaintenanceProxy) container.get().getInstance().get()
 
 ---
 ## API usage
-As I said, there's no maven repo, just as there is no javadoc page.
+As I said, there's no maven repo, just as there is no JavaDoc page.
 You can find documentation in the [api section of the source](https://github.com/KennyTV/Maintenance/tree/master/maintenance-api/src/main/java/eu/kennytv/maintenance/api).
 
 An example of how to use some of its methods could be the following:
