@@ -37,7 +37,7 @@ IMaintenance api = MaintenanceSpongeAPI.getAPI();
 On Velocity however, you there is no utility class, so you have to get the api instance yourself by using:
 ```java
 // proxyServer should be your instance of com.velocitypowered.api.proxy.ProxyServer
-Optional<PluginContainer> container = proxyServer.getPluginManager().getPlugin("maintenancevelocity");
+Optional<PluginContainer> container = proxyServer.getPluginManager().getPlugin("maintenance");
 if (!container.isPresent() || !container.get().getInstance().isPresent())
   throw new IllegalArgumentException("Could not get instance of MaintenanceVelocity! Broken/custom build of the plugin?");
 IMaintenanceProxy api =  (IMaintenanceProxy) container.get().getInstance().get();
