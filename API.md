@@ -3,7 +3,7 @@ As I don't think it is really necessary, I currently don't have an actual maven 
 Nonetheless, you can hook into the plugin and use its given API methods, if you really need to.
 
 ## Using Maintenance as a dependency
-You more or less have to possibilities hooking into Maintenance.
+You more or less have two possibilities hooking into Maintenance - both of them aren't the nicest, since I don't have published builds to any Maven repositories.
 
 ### Adding it to the project's libraries
 You can simply [download the API jar file](https://github.com/KennyTV/Maintenance/raw/master/MaintenanceAPI.jar) and add it to your project's library (this works slightly differently for different IDE, but a quick google search should reveal that).
