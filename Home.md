@@ -8,7 +8,7 @@ There's not really that much to tell, but you can find information on how to set
 ### Looking for downloads?
 * [GitHub](https://github.com/KennyTV/Maintenance/releases) (recommended)
 * [Spigot forums](https://www.spigotmc.org/resources/maintenance.40699/)
-* [Development builds](https://kennytv.eu/maintenance/snapshot/) **(CURRENTLY DEAD)**
+
 * [Changelogs](https://github.com/KennyTV/Maintenance/blob/master/.github/CHANGELOG.md)
 
 ### Other forum threads
