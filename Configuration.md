@@ -143,6 +143,16 @@ Other available default languages are `de` (German), `fr` (French), `pt` (Portug
 
 Other that that, you can simply edit the messages present in the file to your hearts content.
 
+Here's a secret setting you can insert into the language file, to set custom kick messages for individual servers.
+If you want to do that, here's an example you can throw somewhere into the file:
+```yaml
+# Here you can set kick messages for individual proxied servers.
+singleMaintenanceKicks:
+  Build-Server1: "&8[&eMaintenance&8] &cThe server %SERVER% is currently under maintenance! You can run around in the lobby in the meantime!"
+singleMaintenanceKicksComplete:
+  Build-Server1: "&cThe server %SERVER% is under maintenance!%NEWLINE%&cYou may try to rejoin to go onto another server!"
+```
+
 ## WhitelistedPlayers file
 Players listed in this file can join the server regardless of whether maintenance is enabled or not.
 You can either add and remove players to/from the maintenance whitelist with the [`/maintenance <add/remove> <name/uuid>`](https://github.com/KennyTV/Maintenance/wiki/Commands#maintenance-add-nameuuid) command, or do the same by hand in the file itself.
