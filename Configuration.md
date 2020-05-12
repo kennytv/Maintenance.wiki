@@ -104,9 +104,16 @@ If maintenance is enabled on a proxied server, the players on that server will o
 
 If there is no fallback server set or it it is for some reason  not reachable, players will instead be kicked off the entire network.
 
+If you want to define multiple fallback servers, you can also set a list to this field, for example:
+```
+fallback:
+  - lobby
+  - Server2
+```
+
 ---
 #### `waiting-server`
-Default: ``\
+Default: empty\
 If maintenance is enabled globally, you can define a "waiting" lobby for players to be sent to instead of being kicked. New players will also be connected to this waiting server.
 Leave this empty to disable the feature.
 
