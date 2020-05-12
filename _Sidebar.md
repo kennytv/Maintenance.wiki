@@ -4,9 +4,11 @@
 * [**Plugin updates**](https://github.com/KennyTV/Maintenance/wiki/Updates)
 
 ### Setup (and features)
-* [**Configuration**](https://github.com/KennyTV/Maintenance/wiki/Configuration)
 * [**Commands**](https://github.com/KennyTV/Maintenance/wiki/Commands)
 * [**Permissions**](https://github.com/KennyTV/Maintenance/wiki/Permissions)
+* [**Configuration**](https://github.com/KennyTV/Maintenance/wiki/Configuration)
+* [**Language file**](https://github.com/KennyTV/Maintenance/wiki/Configuration#language-file)
+* [**Whitelisted players**](https://github.com/KennyTV/Maintenance/wiki/Configuration#whitelistedplayers-file)
 
 ### API
 * [**Maintenance as a dependency**](https://github.com/KennyTV/Maintenance/wiki/API#using-maintenance-as-a-dependency)
