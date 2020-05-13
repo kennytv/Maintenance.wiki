@@ -157,7 +157,7 @@ If you want to do that, here's an example you can throw somewhere into the file:
 singleMaintenanceKicks:
   Build-Server1: "&8[&eMaintenance&8] &cThe server %SERVER% is currently under maintenance! You can run around in the lobby in the meantime!"
 singleMaintenanceKicksComplete:
-  Build-Server1: "&cThe server %SERVER% is under maintenance!%NEWLINE%&cYou may try to rejoin to go onto another server!"
+  Build-Server1: "&cThe server %SERVER% is under maintenance!\n&cYou may try to rejoin to go onto another server!"
 ```
 
 ## WhitelistedPlayers file
