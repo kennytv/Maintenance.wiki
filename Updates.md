@@ -23,3 +23,14 @@ The other option is to use the `/maintenance update` (and subsequently `/mainten
 ## Changelogs
 For any update, you can read up on the changes in the [**changelogs**](https://github.com/KennyTV/Maintenance/blob/master/.github/CHANGELOG.md).
 Other than that, the [Spigot plugin page](https://www.spigotmc.org/resources/maintenance.40699/) will have all changelogs given in a detailled manner as well.
+
+---
+# Updating config files
+## Updating from any version higher than 3.0
+You're lucky, config, language file, and other formatting are all 100% automatically updated on server start! :)
+
+## Updating from versions older than 3.0 to that or higher
+- Rename the old `bungee-config.yml`/`spigot-config.yml` to `config.yml`
+- Delete the `SpigotServers.yml` if present and put the list in the config under `proxied-maintenance-servers`, move the `fallback` field to the config as well
+- Move the `maintenance-icon.png` from the server's base directory into the plugin's directory
+- Delete your old language file, you will have to manually copy over text to the newly created file
