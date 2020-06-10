@@ -27,7 +27,7 @@ Other than that, the [Spigot plugin page](https://www.spigotmc.org/resources/mai
 ---
 # Updating config files
 ## Updating from 3.x or higher
-You're lucky, config, language file, and other formatting are all 100% automatically updated on server start! :)
+You're lucky; Config, language file, and other formatting are all 100% automatically updated on server start! :)
 
 ## Updating from 2.x
 - Rename the old `bungee-config.yml`/`spigot-config.yml` to `config.yml`
