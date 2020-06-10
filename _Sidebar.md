@@ -2,7 +2,7 @@
 
 * [**Home**](https://github.com/KennyTV/Maintenance/wiki)
 * [**Plugin updates**](https://github.com/KennyTV/Maintenance/wiki/Updates)
-* [**Updating from 2.x**](https://github.com/KennyTV/Maintenance/wiki/Updates#updating-from-versions-older-than-30-to-that-or-higher)
+* [**Updating from 2.x**](https://github.com/KennyTV/Maintenance/wiki/Updates#updating-from-2x)
 
 ### Setup (and features)
 * [**Commands**](https://github.com/KennyTV/Maintenance/wiki/Commands)
