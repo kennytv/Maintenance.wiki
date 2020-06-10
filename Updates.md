@@ -31,6 +31,8 @@ You're lucky, config, language file, and other formatting are all 100% automatic
 
 ## Updating from 2.x
 - Rename the old `bungee-config.yml`/`spigot-config.yml` to `config.yml`
+- Put the message in `pingmessage` into a list: `pingmessages: [pingmessage]` 
+- Rename the `enable-maintenance-mode` field to `maintenance-enabled`
 - Delete the `SpigotServers.yml` if present and put the list in the config under `proxied-maintenance-servers`, move the `fallback` field to the config as well
 - Move the `maintenance-icon.png` from the server's base directory into the plugin's directory
 - Delete your old language file, you will have to manually copy over text to the newly created file
