@@ -26,7 +26,7 @@ Other than that, the [Spigot plugin page](https://www.spigotmc.org/resources/mai
 
 ---
 # Updating config files
-## Updating from any version higher than 3.0
+## Updating from 2.x to 3.x or higher
 You're lucky, config, language file, and other formatting are all 100% automatically updated on server start! :)
 
 ## Updating from versions older than 3.0 to that or higher
