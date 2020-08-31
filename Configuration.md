@@ -163,12 +163,12 @@ singleMaintenanceKicksComplete:
 ## WhitelistedPlayers file
 Players listed in this file can join the server regardless of whether maintenance is enabled or not.
 You can either add and remove players to/from the maintenance whitelist with the [`/maintenance <add/remove> <name/uuid>`](https://github.com/KennyTV/Maintenance/wiki/Commands#maintenance-add-nameuuid) command, or do the same by hand in the file itself.
-To do this, simply put their uuid and name into the file in this format: `<uuid>: <name>`.
+Since 3.0.6, you can manually add offline players on proxies with `/maintenance add <uuid> <name>`.
+To manually add them to the file, simply put their uuid and name into the file in this format: `<uuid>: <name>`.
 
 An example could be:
 ```yaml
 # You can add and remove players with the '/maintenance <add/remove> <name/uuid>' command.
-# Since 3.0.6, you can manually add offline players on proxies with `/maintenance add <uuid> <name>`
 # Alternatively, you can just add their uuid and name here by hand in the following format:
 
 a8179ff3-c201-4a75-bdaa-9d14aca6f83f: KennyTV
