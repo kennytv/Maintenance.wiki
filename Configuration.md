@@ -168,6 +168,7 @@ To do this, simply put their uuid and name into the file in this format: `<uuid>
 An example could be:
 ```yaml
 # You can add and remove players with the '/maintenance <add/remove> <name/uuid>' command.
+# Since 3.0.6, you can manually add offline players on proxies with `/maintenance add <uuid> <name>`
 # Alternatively, you can just add their uuid and name here by hand in the following format:
 
 a8179ff3-c201-4a75-bdaa-9d14aca6f83f: KennyTV
