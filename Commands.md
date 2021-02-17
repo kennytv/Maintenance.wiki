@@ -30,6 +30,12 @@ Starts a timer after which maintenance will be disabled.
 You can include the `%TIMER%` variable into your maintenance motd to display the remaining time.
 
 ---
+##### `/maintenance schedule <minutes> <minutesToEnd>`
+Permission: `maintenance.singleserver.timer`\
+Starts a timer after which maintenance will be enabled, then disabled according to the second parameter.
+You can include the `%TIMER%` variable into your maintenance motd to display the remaining time.
+
+---
 ##### `/maintenance dump`
 Permission: `maintenance.dump`\
 Dumps some server information, necessary for bug reports.
@@ -115,6 +121,11 @@ Starts a timer after which maintenance will be enabled on a proxied server.
 ##### `/maintenance endtimer <server> <minutes>`
 Permission: `maintenance.singleserver.timer`\
 Starts a timer after which maintenance will be disabled on a proxied server.
+
+---
+##### `/maintenance schedule <server> <minutes> <minutesToEnd>`
+Permission: `maintenance.singleserver.timer`\
+Starts a timer after which maintenance will be enabled on a proxied server, then disabled according to the second parameter.
 
 ---
 ##### `/maintenance status`
