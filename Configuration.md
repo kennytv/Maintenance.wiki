@@ -5,6 +5,12 @@ It will be created when you start your server with this plugin on it for the fir
 ## Configuration file
 Here's a list of configuration fields and a short explanation for each one.
 
+## Component formatting
+**Maintenance DOES NOT SUPPORT LEGACY TEXT (`§`/`&`)**.
+
+It uses minimessage, which you can find docs on here: https://docs.adventure.kyori.net/minimessage/format.html.
+You can also use https://webui.adventure.kyori.net/ to edit and preview the formatted text.
+
 ---
 ##### `maintenance-enabled`
 Default: `false`\
