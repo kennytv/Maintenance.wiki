@@ -53,9 +53,9 @@ An example of how to use some of its methods could be the following:
 ```java
 package eu.kennytv.fantasticplugin;
 
-import eu.kennytv.maintenance.api.IMaintenance;
-import eu.kennytv.maintenance.api.bungee.MaintenanceBungeeAPI;
-import eu.kennytv.maintenance.api.proxy.IMaintenanceProxy;
+import eu.kennytv.maintenance.api.Maintenance;
+import eu.kennytv.maintenance.api.MaintenanceProvider;
+import eu.kennytv.maintenance.api.proxy.MaintenanceProxy;
 import eu.kennytv.maintenance.api.proxy.Server;
 
 import java.util.Map;
@@ -64,7 +64,7 @@ import java.util.UUID;
 public class SuperFantasticClass {
 
     public void doAwesomeStuff() {
-        IMaintenance api = MaintenanceBungeeAPI.getAPI();
+        Maintenance api = MaintenanceProvider.get();
         if (!api.isMaintenance() && !api.isTaskRunning()) {
             api.setMaintenance(true);
             System.out.println("No task was running, enabled maintenance mode!");
@@ -72,7 +72,7 @@ public class SuperFantasticClass {
     }
 
     public void doEvenAwesomerStuff() {
-        IMaintenance api = MaintenanceBungeeAPI.getAPI();
+        Maintenance api = MaintenanceProvider.get();
         boolean added = api.getSettings().addWhitelistedPlayer(UUID.fromString("a8179ff3-c201-4a75-bdaa-9d14aca6f83f"), "KennyTV");
         if (!added) {
             System.out.println("The player already is in the maintenance whitelist!");
@@ -86,7 +86,7 @@ public class SuperFantasticClass {
     }
 
     public void doAwesomestestStuff() {
-        IMaintenanceProxy api = MaintenanceBungeeAPI.getAPI();
+        MaintenanceProxy api = (MaintenanceProxy) MaintenanceProvider.get();
         Server lobby = api.getServer("Lobby1");
         if (!api.isMaintenance(lobby)) {
             // The 'changed' boolean obviously always be true, see the check one line above.
