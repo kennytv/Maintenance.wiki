@@ -146,7 +146,7 @@ If you for some reason are not able to establish SSL connections to your databas
 ---
 ## Language file
 Determines which file most messages will be taken from, the default is `en` (English).
-Other available default languages are `de` (German), `fr` (French), `pt` (Portuguese), `es` (Spanish), `ru` (Russian), and `it` (Italian).
+Other available default languages are `de` (German), `fr` (French), `pt` (Portuguese), `es` (Spanish), `ru` (Russian), zh (Chinese), `it` (Italian), and `pl` (Polish).
 
 Other that that, you can simply edit the messages present in the file to your hearts content.
 
@@ -155,9 +155,9 @@ If you want to do that, here's an example you can throw somewhere into the file:
 ```yaml
 # Here you can set kick messages for individual proxied servers.
 singleMaintenanceKicks:
-  Build-Server1: "&8[&eMaintenance&8] &cThe server %SERVER% is currently under maintenance! You can run around in the lobby in the meantime!"
+  Build-Server1: "<prefix><red>The server %SERVER% is currently under maintenance! You can run around in the lobby in the meantime!"
 singleMaintenanceKicksComplete:
-  Build-Server1: "&cThe server %SERVER% is under maintenance!\n&cYou may try to rejoin to go onto another server!"
+  Build-Server1: "<red>The server %SERVER% is under maintenance!<br><red>You may try to rejoin to go onto another server!"
 ```
 
 ## WhitelistedPlayers file
