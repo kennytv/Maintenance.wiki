@@ -13,10 +13,17 @@ Enables maintenance on your server. Also changeable using the `/maintenance <on/
 If running on Bungee/Velocity and using MySQL, this value is ignored.
 
 ---
+##### `enable-pingmessages`
+Default: `true`\
+With this option you can disable the custom Maintenance pingmessages while maintenance is enabled.
+
+---
 ##### `pingmessages`
 Default:\
-`  - "&cMaintenance mode!%NEWLINE%&6We will be back soon!"`\
+`  - "<red>Currently under maintenance<br><gradient:#fbffc2:#0fffff>We will be back soon!"`\
 The message shown in the multiplayer server list motd when maintenance is enabled.
+
+Line breaks can be added with a `<br>`.
 
 If you put in multiple entries, one of them will be chosen randomly on every ping.
 
@@ -30,7 +37,7 @@ Enables specific pingmessages to be shown during endtimers. See below for more i
 ---
 #### `timerspecific-messages`
 Default:\
-`  - "&cMaintenance mode!%NEWLINE%&6We will be back in %TIMER%!"`\
+`  - "<red>Currently under maintenance<br><gradient:#fbffc2:#fffff>Come back in:</gradient> <color:#aa55ee>%TIMER%"`\
 Similar to the `pingmessages` setting, these messages will be shown for the motd when an endtimer is running, so you can have different messages for when an endtimer is running/not running.
 
 The `%TIMER%` variable shows the time left. Its format can be edited in the language file.
@@ -42,20 +49,31 @@ Enables the playercountmessage (see a field below). If disables, the normal play
 
 ---
 ##### `playercountmessage`
-Default: `&4Maintenance`\
+Default: `<dark_red>Maintenance`\
 Shown at the top right corner of the server in the serverlist, where the playercount would normally be displayed.
 
-If you still want to include the playercount (but in a custom message), `%ONLINE%` and `%MAX%` can do just that (e.g. `"&cMaintenance &7%ONLINE%&8/&7%MAX%"`).
+DOES NOT SUPPORT RGB!
+
+If you still want to include the playercount (but in a custom message), `%ONLINE%` and `%MAX%` can do just that (e.g. `"Maintenance %ONLINE%/%MAX%"`).
 
 ---
 ##### `playercounthovermessage`
-Default: `"&cCurrently under%NEWLINE%&cmaintenance"`\
+Default: `"<red>Currently under<br><red>maintenance"`\
 Is shown when you move your mouse above the text at the top right corner of the server in the serverlist, where the playercount would normally be displayed.
+
+DOES NOT SUPPORT RGB!
 
 ---
 ##### `custom-maintenance-icon`
 Default: `false`\
 If set to true, the server icon will be changed to the `maintenance-icon.png` file in the plugin's folder during maintenance.
+
+---
+##### `commands-on-maintenance-enable` and `commands-on-maintenance-disable`
+Default: `[]`\
+Any extra commands inside of the arrays will be executed when maintenance is enabled/disabled.
+
+Example: `commands-on-maintenance-enable: ["say hello!", "stop"]`
 
 ---
 ##### `send-join-notification`
