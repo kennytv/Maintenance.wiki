@@ -6,7 +6,7 @@ Nonetheless, you can hook into the plugin and use its given API methods, if you 
 You more or less have two possibilities hooking into Maintenance - both of them aren't the nicest, since I don't have published builds to any Maven repositories.
 
 ### Adding it to the project's libraries
-You can simply [download the API jar file](https://github.com/KennyTV/Maintenance/raw/master/MaintenanceAPI.jar) and add it to your project's library (this works slightly differently for different IDE, but a quick google search should reveal that).
+You can simply download the plugin jar and add it to your project's library (this works slightly differently for different IDE, but a quick google search should reveal that).
 
 ### Installing it with a shell to maven
 Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](https://gist.github.com/KennyTV/9edff4b306164ab5c1956b8b2f216d6a).
@@ -19,29 +19,30 @@ Now you can add it to your maven project by including this in your pom:
     <dependency>
         <groupId>eu.kennytv.maintenance</groupId>
         <artifactId>maintenance-api</artifactId>
-        <version>3.0.5</version>
+        <version>4.0.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
----
-## Getting an API instance
-You can either get the api instance through the server's pluginmanager or through a comfort method (doing exactly that).
-Depending on what platform you are on, you can get it by using one of the following utility classes:
-```java
-IMaintenanceProxy api = MaintenanceBungeeAPI.getAPI();
-IMaintenance api = MaintenanceSpigotAPI.getAPI();
-IMaintenance api = MaintenanceSpongeAPI.getAPI();
+OR, if you need the proxy extensions;
+```xml
+<dependencies>
+    <dependency>
+        <groupId>eu.kennytv.maintenance</groupId>
+        <artifactId>maintenance-api-proxy</artifactId>
+        <version>4.0.0</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
 ```
 
-On Velocity however, you there is no utility class, so you have to get the api instance yourself by using:
+---
+## Getting an API instance
+You can either get the api instance through the server's pluginmanager or through a quicker util.
+Depending on what platform you are on, you can get it by using one of the following utility class:
 ```java
-// proxyServer should be your instance of com.velocitypowered.api.proxy.ProxyServer
-Optional<PluginContainer> container = proxyServer.getPluginManager().getPlugin("maintenance");
-if (!container.isPresent() || !container.get().getInstance().isPresent()) {
-  throw new IllegalArgumentException("Could not get instance of MaintenanceVelocity! Broken/custom build of the plugin?");
-}
-IMaintenanceProxy api =  (IMaintenanceProxy) container.get().getInstance().get();
+MaintenanceProxy api = (MaintenanceProxy ) MaintenanceProvider.get();
+Maintenance api = MaintenanceProvider.get();
 ```
 
 ---
