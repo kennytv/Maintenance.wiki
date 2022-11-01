@@ -99,3 +99,17 @@ public class SuperFantasticClass {
     }
 }
 ```
+## Maintenance events
+To listen to Maintenance events, use the EventManager you can get through Maintenance API, like so:
+```java
+    public void registerListeners() {
+        MaintenanceProvider.get().getEventManager().registerListener(new MaintenanceChangedListener(), MaintenanceChangedEvent.class);
+    }
+    
+    public static final class MaintenanceChangedListener extends EventListener<MaintenanceChangedEvent> {
+        @Override
+        public void onEvent(MaintenanceChangedEvent event) {
+            // do something
+        }
+    }
+```
