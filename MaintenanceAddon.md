@@ -6,7 +6,12 @@ The addon sends all necessary information from the Bungee to the Spigot servers,
 After that, the addon creates the placeholders on those Spigot servers and they can be used.
 
 ## Installation
-You have to put the **addon jar** (not the main one! see download section below) both on your Bungee's plugins folder, as well as every Spigot server's plugin folder, for which you want to have the placeholders on.
+Step 0.1: Make sure the [main Maintenance plugin](https://hangar.papermc.io/kennytv/Maintenance) is on your proxy (Velocity/Bungee), NOT on your backend servers.\
+Step 0.2: Stop your proxy and backend servers you want placeholders on.\
+Step 1: Put the **addon jar** into the plugin folder of **both your proxy and the backend servers**.\
+Step 2: Start the proxy and backend servers again.\
+Step 3: Join and see if it worked with `/papi parse null %maintenance_status%`.
+
 After the first start with the addon on the Bungee, an `addon.yml` file will be created in the MaintenanceBungee directory.
 In there, you can change the messages the placeholders should display.
 
