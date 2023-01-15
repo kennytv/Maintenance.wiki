@@ -6,7 +6,7 @@ This permission is also required to receive update notifications.
 ## Command permissions
 The `maintenance.command` permission is required to use the `/maintenance` command in general.
 
-To get a full list of command permission, see [**here**](https://github.com/KennyTV/Maintenance/wiki/Commands).
+To get a full list of command permission, see [**here**](https://github.com/kennytv/Maintenance/wiki/Commands).
 
 ## Other permissions
 * `maintenance.bypass` to be able to join the server during maintenance
