@@ -15,8 +15,8 @@ Both minor and major updates however should **always** be greatly considered to 
 
 ## Updating
 If there is an update, you can choose to download the latest version from either one of these websites:
-* [GitHub](https://github.com/KennyTV/Maintenance/releases) (recommended)
-* [Spigot forums](https://www.spigotmc.org/resources/maintenance.40699/)
+* [GitHub](https://github.com/kennytv/Maintenance/releases) (recommended)
+* [Hangar](https://hangar.papermc.io/kennytv/Maintenance)
 
 The other option is to use the `/maintenance update` (and subsequently `/maintenance forceupdate`) command ingame, to have the latest version automatically installed. This means however, that you have to restart your server more or less directly after updating, as it might throw up some issues (due to the plugin jar being replaced). If you restart the server afterwards, the newest version will be installed and you will be perfectly fine.
 
