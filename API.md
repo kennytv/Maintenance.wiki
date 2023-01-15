@@ -9,7 +9,7 @@ You more or less have two possibilities hooking into Maintenance - both of them 
 You can simply download the plugin jar and add it to your project's library (this works slightly differently for different IDE, but a quick google search should reveal that).
 
 ### Installing it with a shell to maven
-Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](https://gist.github.com/KennyTV/9edff4b306164ab5c1956b8b2f216d6a).
+Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](https://gist.github.com/kennytv/9edff4b306164ab5c1956b8b2f216d6a).
 
 After saving and executing it (e.g. with Git Bash), the API will automatically be installed to your local maven repository when executing the shell.
 
@@ -48,7 +48,7 @@ Maintenance api = MaintenanceProvider.get();
 ---
 ## API usage
 As I said, there's no maven repo, just as there is no JavaDoc page.
-You can find documentation in the [api section of the source](https://github.com/KennyTV/Maintenance/tree/master/maintenance-api/src/main/java/eu/kennytv/maintenance/api).
+You can find documentation in the [api section of the source](https://github.com/kennytv/Maintenance/tree/master/maintenance-api/src/main/java/eu/kennytv/maintenance/api).
 
 An example of how to use some of its methods could be the following:
 ```java
