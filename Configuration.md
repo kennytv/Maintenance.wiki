@@ -1,5 +1,5 @@
 ## General
-You can find the config file with all its fields and comments [**here**](https://gist.github.com/KennyTV/a73f2aed1e278d4c927f9f6a3ef9fde2).
+You can find the config file with all its fields and comments [**here**](https://gist.github.com/kennytv/a73f2aed1e278d4c927f9f6a3ef9fde2).
 It will be created when you start your server with this plugin on it for the first time. Next to the config, a `language-en.yml` and a `WhitelistedPlayers.yml` file will be created as well.
 
 ## Configuration file
@@ -195,6 +195,6 @@ An example could be:
 # You can add and remove players with the '/maintenance <add/remove> <name/uuid>' command.
 # Alternatively, you can just add their uuid and name here by hand in the following format:
 
-a8179ff3-c201-4a75-bdaa-9d14aca6f83f: KennyTV
+a8179ff3-c201-4a75-bdaa-9d14aca6f83f: kennytv
 069a79f4-44e9-4726-a5be-fca90e38aaf5: Notch
 ```
