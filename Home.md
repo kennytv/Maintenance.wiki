@@ -6,7 +6,7 @@ There's not really that much to tell, but you can find information on how to set
 ---
 
 ### Looking for downloads?
-* [GitHub](https://github.com/KennyTV/Maintenance/releases) (recommended)
+* [GitHub](https://github.com/kennytv/Maintenance/releases) (recommended)
 * [Spigot forums](https://www.spigotmc.org/resources/maintenance.40699/)
 * [Changelogs](https://github.com/KennyTV/Maintenance/blob/master/.github/CHANGELOG.md)
 
@@ -17,7 +17,7 @@ There's not really that much to tell, but you can find information on how to set
 
 ## Support
 ### Bug reports
-You can report bugs on the [issue tracker](https://github.com/KennyTV/Maintenance/issues) here on GitHub.
+You can report bugs on the [issue tracker](https://github.com/kennytv/Maintenance/issues) here on GitHub.
 
 ### Other problems/questions
 If you simply want to chat or want to ask some other questions, you can join my Discord server by clicking the wonderful image below ✨
