@@ -172,6 +172,8 @@ If you for some reason are not able to establish SSL connections to your databas
 Determines which file most messages will be taken from, the default is `en` (English).
 Other available default languages are `de` (German), `fr` (French), `pt` (Portuguese), `es` (Spanish), `ru` (Russian), zh (Chinese), `it` (Italian), and `pl` (Polish).
 
+If you want to get the proofreader or translator role on Crodwin, join our Discord. All translations are managed here: https://crowdin.com/project/maintenance
+
 Other that that, you can simply edit the messages present in the file to your hearts content.
 
 Here's a secret setting you can insert into the language file, to set custom kick messages for individual servers.
