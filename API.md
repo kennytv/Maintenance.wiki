@@ -6,12 +6,7 @@ Nonetheless, you can hook into the plugin and use its given API methods, if you 
 You more or less have two possibilities hooking into Maintenance - both of them aren't the nicest, since I don't have published builds to any Maven repositories.
 
 ### Adding it to the project's libraries
-You can simply download the plugin jar and add it to your project's library (this works slightly differently for different IDE, but a quick google search should reveal that).
-
-### Installing it with a shell to maven
-Create a new file on your computer named `installAPI.sh`, open it with notepad (or any other text editor) and paste the [text found here](https://gist.github.com/kennytv/9edff4b306164ab5c1956b8b2f216d6a).
-
-After saving and executing it (e.g. with Git Bash), the API will automatically be installed to your local maven repository when executing the shell.
+Maintenance is not published to any maven repository at the moment. Clone the repository and run `./gradlew publishToMavenLocal`.
 
 Now you can add it to your maven project by including this in your pom:
 ```xml
