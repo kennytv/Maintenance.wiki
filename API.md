@@ -6,7 +6,7 @@ Nonetheless, you can hook into the plugin and use its given API methods, if you 
 You more or less have two possibilities hooking into Maintenance - both of them aren't the nicest, since I don't have published builds to any Maven repositories.
 
 ### Adding it to the project's libraries
-Maintenance is published to `https://oss.sonatype.org/content/repositories/snapshots/`.
+Maintenance is published to `https://s01.oss.sonatype.org/content/repositories/snapshots/`.
 
 You can add it to your maven project by including this in your pom:
 ```xml
