@@ -6,15 +6,15 @@ Nonetheless, you can hook into the plugin and use its given API methods, if you 
 You more or less have two possibilities hooking into Maintenance - both of them aren't the nicest, since I don't have published builds to any Maven repositories.
 
 ### Adding it to the project's libraries
-Maintenance is not published to any maven repository at the moment. Clone the repository and run `./gradlew publishToMavenLocal`.
+Maintenance is published to `https://oss.sonatype.org/content/repositories/snapshots/`.
 
-Now you can add it to your maven project by including this in your pom:
+You can add it to your maven project by including this in your pom:
 ```xml
 <dependencies>
     <dependency>
         <groupId>eu.kennytv.maintenance</groupId>
         <artifactId>maintenance-api</artifactId>
-        <version>4.0.0</version>
+        <version>4.2.0-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -25,7 +25,7 @@ OR, if you need the proxy extensions;
     <dependency>
         <groupId>eu.kennytv.maintenance</groupId>
         <artifactId>maintenance-api-proxy</artifactId>
-        <version>4.0.0</version>
+        <version>4.2.0-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
