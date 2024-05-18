@@ -35,9 +35,6 @@ Maintenance api = MaintenanceProvider.get();
 
 ---
 ## API usage
-As I said, there's no maven repo, just as there is no JavaDoc page.
-You can find documentation in the [api section of the source](https://github.com/kennytv/Maintenance/tree/master/maintenance-api/src/main/java/eu/kennytv/maintenance/api).
-
 An example of how to use some of its methods could be the following:
 ```java
 package eu.kennytv.fantasticplugin;
