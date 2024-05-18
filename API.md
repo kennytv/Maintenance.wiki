@@ -1,5 +1,5 @@
 ## Using Maintenance as a dependency
-Maintenance is published to maven central, so no extra repository is required.
+[Maintenance is published to maven central](https://central.sonatype.com/artifact/eu.kennytv.maintenance/maintenance-api), so no extra repository is required.
 
 You can add it to your maven project by including this in your pom:
 ```xml
