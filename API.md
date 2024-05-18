@@ -1,7 +1,3 @@
-## General info
-As I don't think it is really necessary, I currently don't have an actual maven repo set up.
-Nonetheless, you can hook into the plugin and use its given API methods, if you really need to.
-
 ## Using Maintenance as a dependency
 Maintenance is published to maven central, so no extra repository is required.
 
