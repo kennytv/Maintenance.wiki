@@ -29,7 +29,7 @@ OR, if you need the proxy extensions;
 You can either get the api instance through the server's pluginmanager or through a quicker util.
 Depending on what platform you are on, you can get it by using one of the following utility class:
 ```java
-MaintenanceProxy api = (MaintenanceProxy ) MaintenanceProvider.get();
+MaintenanceProxy api = (MaintenanceProxy) MaintenanceProvider.get();
 Maintenance api = MaintenanceProvider.get();
 ```
 
