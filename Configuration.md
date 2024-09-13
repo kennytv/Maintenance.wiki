@@ -19,12 +19,12 @@ Enables maintenance on your server. Also changeable using the `/maintenance <on/
 If running on Bungee/Velocity and using MySQL, this value is ignored.
 
 ---
-##### `enable-pingmessages`
+##### `ping-message.enabled`
 Default: `true`\
 With this option you can disable the custom Maintenance pingmessages while maintenance is enabled.
 
 ---
-##### `pingmessages`
+##### `ping-message.messages`
 Default:\
 `  - "<red>Currently under maintenance<br><gradient:#fbffc2:#0fffff>We will be back soon!"`\
 The message shown in the multiplayer server list motd when maintenance is enabled.
@@ -36,12 +36,12 @@ If you put in multiple entries, one of them will be chosen randomly on every pin
 If running an endtimer, the time left can be displayed by including `%TIMER%` in a pingmessage (also works in playercount(-hover) message).
 
 ---
-#### `enable-timerspecific-messages`
+#### `ping-message.enable-timer-specific-messages`
 Default: `false`\
 Enables specific pingmessages to be shown during endtimers. See below for more info.
 
 ---
-#### `timerspecific-messages`
+#### `ping-message.timer-messages`
 Default:\
 `  - "<red>Currently under maintenance<br><gradient:#fbffc2:#fffff>Come back in:</gradient> <color:#aa55ee>%TIMER%"`\
 Similar to the `pingmessages` setting, these messages will be shown for the motd when an endtimer is running, so you can have different messages for when an endtimer is running/not running.
@@ -49,21 +49,26 @@ Similar to the `pingmessages` setting, these messages will be shown for the motd
 The `%TIMER%` variable shows the time left. Its format can be edited in the language file.
 
 ---
-##### `enable-playercountmessage` 
+##### `player-count-message.enabled` 
 Default: `true`\
-Enables the playercountmessage (see a field below). If disables, the normal playercount will be shown during maintenance.
+Enables the player count message (see a field below). If disables, the normal player count will be shown during maintenance.
 
 ---
-##### `playercountmessage`
+##### `player-count-message.message`
 Default: `<dark_red>Maintenance`\
-Shown at the top right corner of the server in the serverlist, where the playercount would normally be displayed.
+Shown at the top right corner of the server in the server list, where the player count would normally be displayed.
 
 DOES NOT SUPPORT RGB!
 
-If you still want to include the playercount (but in a custom message), `%ONLINE%` and `%MAX%` can do just that (e.g. `"Maintenance %ONLINE%/%MAX%"`).
+If you still want to include the player count (but in a custom message), `%ONLINE%` and `%MAX%` can do just that (e.g. `"Maintenance %ONLINE%/%MAX%"`).
 
 ---
-##### `playercounthovermessage`
+##### `player-list-hover-message.enabled` 
+Default: `true`\
+Enables the player list hover message (see a field below). If disables, the normal player sample list will be shown during maintenance.
+
+---
+##### `player-list-hover-message.message`
 Default: `"<red>Currently under<br><red>maintenance"`\
 Is shown when you move your mouse above the text at the top right corner of the server in the serverlist, where the playercount would normally be displayed.
 
