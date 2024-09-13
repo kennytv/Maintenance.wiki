@@ -1,6 +1,8 @@
 ## List of commands
 The `maintenance.command` permission is required to use the `/maintenance` command in general.
 
+Timer commands accept h/m/s durations, e.g. `1h30m5s` or `90s`.
+
 Arguments in `<>` are variables you have to put in, arguments marked by `[]` don't have to be used/can be ommited.
 
 ---
@@ -19,20 +21,20 @@ Permission: `maintenance.timer`\
 If running a start-/endtimer, it will be canceled.
 
 ---
-##### `/maintenance starttimer <minutes>`
+##### `/maintenance starttimer <enable in>`
 Permission: `maintenance.timer`\
-Starts a timer after which maintenance will be enabled.
+Starts a timer after which maintenance will be enabled (e.g. `1h30m5s` or `90s`).
 
 ---
-##### `/maintenance endtimer <minutes>`
+##### `/maintenance endtimer <disable in>`
 Permission: `maintenance.timer`\
-Starts a timer after which maintenance will be disabled.
+Starts a timer after which maintenance will be disabled  (e.g. `1h30m5s` or `90s`).
 You can include the `%TIMER%` variable into your maintenance motd to display the remaining time.
 
 ---
-##### `/maintenance schedule <minutes> <minutesToEnd>`
+##### `/maintenance schedule <enable in> <maintenance duration>`
 Permission: `maintenance.singleserver.timer`\
-Starts a timer after which maintenance will be enabled, then disabled according to the second parameter.
+Starts a timer after which maintenance will be enabled, then disabled according to the second parameter  (e.g. `1h30m5s` or `90s`).
 You can include the `%TIMER%` variable into your maintenance motd to display the remaining time.
 
 ---
@@ -113,19 +115,19 @@ Permission: `maintenance.singleserver.timer`\
 If running a start-/endtimer for that server, it will be canceled.
 
 ---
-##### `/maintenance starttimer <server> <minutes>`
+##### `/maintenance starttimer <server> <enable in>`
 Permission: `maintenance.singleserver.timer`\
-Starts a timer after which maintenance will be enabled on a proxied server.
+Starts a timer after which maintenance will be enabled on a proxied server (e.g. `1h30m5s` or `90s`).
 
 ---
-##### `/maintenance endtimer <server> <minutes>`
+##### `/maintenance endtimer <server> <disable in>`
 Permission: `maintenance.singleserver.timer`\
-Starts a timer after which maintenance will be disabled on a proxied server.
+Starts a timer after which maintenance will be disabled on a proxied server (e.g. `1h30m5s` or `90s`).
 
 ---
-##### `/maintenance schedule <server> <minutes> <minutesToEnd>`
+##### `/maintenance schedule <server> <enable in> <maintenance duration>`
 Permission: `maintenance.singleserver.timer`\
-Starts a timer after which maintenance will be enabled on a proxied server, then disabled according to the second parameter.
+Starts a timer after which maintenance will be enabled on a proxied server, then disabled according to the second parameter (e.g. `1h30m5s` or `90s`).
 
 ---
 ##### `/maintenance status`
