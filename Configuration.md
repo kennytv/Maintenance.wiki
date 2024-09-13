@@ -175,7 +175,7 @@ If you for some reason are not able to establish SSL connections to your databas
 ---
 ## Language file
 Determines which file most messages will be taken from, the default is `en` (English).
-Other available default languages are `de` (German), `fr` (French), `pt` (Portuguese), `es` (Spanish), `ru` (Russian), zh (Chinese), `it` (Italian), and `pl` (Polish).
+Other available default languages are `de` (German), `fr` (French), `pt` (Portuguese), `es` (Spanish), `ru` (Russian), `zh` (Chinese), `it` (Italian), `pl` (Polish), `tr` (Turkish), `sv` (Swedish), `uk` (Ukrainian), `ja` (Japanese), `da` (Danish), `ko` (Korean), `hu` (Hungarian), `vi` (Vietnamese).
 
 If you want to get the proofreader or translator role on Crodwin, join our Discord. All translations are managed here: https://crowdin.com/project/maintenance
 
