@@ -12,7 +12,7 @@ The other option is to use the `/maintenance update` (and subsequently `/mainten
 
 ## Changelogs
 For any update, you can read up on the changes in the [**changelogs**](https://github.com/KennyTV/Maintenance/blob/master/.github/CHANGELOG.md).
-Other than that, the [Spigot plugin page](https://www.spigotmc.org/resources/maintenance.40699/) will have all changelogs given in a detailled manner as well.
+Other than that, the [Hangar resource page](https://hangar.papermc.io/kennytv/Maintenance/versions) will have all changelogs given in a detailled manner as well.
 
 ---
 # Updating config files
