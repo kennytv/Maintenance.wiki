@@ -24,4 +24,3 @@ To download the latest version of the addon, click **[here](https://hangar.paper
 The addon does not have an autoupdater, which means you will only be notified in the following ways:
 * On its [Hangar page](https://hangar.papermc.io/kennytv/MaintenanceAddon)
 * Announcements on the [Discord server](https://discord.gg/vGCUzHq)
-* Notes in updates of the actual Maintenance plugin
