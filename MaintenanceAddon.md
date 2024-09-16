@@ -1,6 +1,6 @@
 ## Using PlaceholderAPI placeholders
 As a few people asked me to create some PAPI placeholders, I wrote this addon.
-If you are running Maintenance on BungeeCord (other platforms are not supported), you can use the addon to be able to use maintenance placeholders on your Spigot servers.
+**If you are running Maintenance on Velocity or BungeeCord, you can use the addon to be able to use maintenance placeholders on your Paper servers.**
 
 The addon sends all necessary information from the Bungee to the Spigot servers, that need them.
 After that, the addon creates the placeholders on those Spigot servers and they can be used.
