@@ -2,8 +2,7 @@
 As a few people asked me to create some PAPI placeholders, I wrote this addon.
 **If you are running Maintenance on Velocity or BungeeCord, you can use the addon to be able to use maintenance placeholders on your Paper servers.**
 
-The addon sends all necessary information from the Bungee to the Spigot servers, that need them.
-After that, the addon creates the placeholders on those Spigot servers and they can be used.
+The addon sends all necessary information from the proxy to the backend servers that need them.
 
 ## Installation
 Step 0.1: Make sure the [main Maintenance plugin](https://hangar.papermc.io/kennytv/Maintenance) is on your proxy (Velocity/Bungee), NOT on your backend servers.\
